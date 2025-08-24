@@ -1,0 +1,6 @@
+// Copy these constants to the top of esp32_knn.ino
+#define KNN_K 5
+#define TRAIN_SAMPLES 320
+#define FEATURE_DIM 1
+const float SCALER_MEAN[] = {24.9625};
+const float SCALER_SCALE[] = {9.358744240014255};
